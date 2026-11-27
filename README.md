@@ -52,20 +52,6 @@
 **Link:** [fid098/Veryfi](https://github.com/fid098/Veryfi)  
 **Prize:** 🎁 M5GO IoT Starter Kit
 
-### ⭐ Google Student AI Hackathon · Selected Participant (1 of 52 from 900+ applicants)
-**Project:** MeetSpot  
-**Description:** A Kotlin Android app using Google Maps APIs to help friends find the best place to meet.  
-**Link:** [mideyy7/MeetSpot](https://github.com/mideyy7/MeetSpot)
-
-### 🥇 Compare The Market · Claude Plug-in Hackathon · 1st Place
-**Description:** A Claude Code plugin that classifies failed GitLab pipelines with a deterministic, 121-test Python engine, then retries or escalates within hard limits.
-
-### 🏅 Compare The Market · Optimising AI Workflow Hackathon · Most Ambitious Award
-**Description:** A deterministic gatekeeper for the AI merge-request reviewer: 83.8% fewer tokens on 16 production MRs with no false skips.
-
-### 🏅 Citadel Securities Europe Spring Terminal Invitational · Top 10
-**Description:** An algorithm for Terminal, a tower-defence strategy game, played head-to-head against other teams' bots.
-
 ### 🥈 UKMT Senior Mathematical Challenge · 2× Silver (2023 & 2024)
 
 
