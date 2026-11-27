@@ -7,14 +7,6 @@
 
 ---
 
-## Experience
-- **Quantitative Developer, Quants@UOM (Mar 2026–Oct 2026)**  
-- **Software Engineer Intern, Compare The Market (July 2026–Sept 2026)**
-- **Technical Expert, Google Developer Group on Campus (Sept 2026–Present)**
-- **Student Research Intern, University of Manchester (Oct 2026–Present)**  
-
-
-
 ## Achievements
 
 ### 🥇 Imperial College Algothon 2026 · 1st Place, Jump Trading Track
