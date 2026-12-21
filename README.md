@@ -9,6 +9,18 @@
 
 ## Achievements
 
+### 🥇 SpyHack 2026 · 2× 1st Place, 1× 3rd Place
+**Project:** Domino  
+**Description:** Predicts which services fail next in a power cut, when and why, and shares that picture between devices with no internet or mobile signal. I built most of the Android field app.  
+**Link:** [Leena26/CrackedEngineers](https://github.com/Leena26/CrackedEngineers) · [Pitch site](https://mideyy7.github.io/domino-pitch/)
+
+- 🥇 **Going Dark · 1st Place:** reports pass directly between devices over Bluetooth and Wi-Fi Direct, tested on a real tablet and phone.  
+  **Prize:** 🎁 5 × arcX Anatomy of Disinformation courses (£189 each)
+- 🥇 **Intelligence Evolved · 1st Place:** covers the full intelligence cycle, from asking the field to check a service to a plain-English situation report.  
+  **Prize:** 🎁 £200
+- 🥉 **NCC Group Track · 3rd Place:** separate from Domino, we solved three Cold War-style ciphers (M-138-A, M-209 and Morse) with Python solvers.  
+  **Prize:** 🎁 Visit to NCC Group's Manchester HQ, mentorship and a company Rubik's Cube
+
 ### 🥇 Imperial College Algothon 2026 · 1st Place, Jump Trading Track
 **Description:** Trading bots for a 24-hour simulated exchange of 8 products settled on live London data (Thames tide, weather, Heathrow flights).  
 **Link:** [mideyy7/algothon](https://github.com/mideyy7/algothon)  
