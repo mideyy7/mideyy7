@@ -6,7 +6,7 @@
 
 ---
 
-## Achievements
+## Achievements - 11x hackathon winner
 
 **🥇 SpyHack 2026 · 2× 1st Place, 1× 3rd Place**  
 **Project:** Domino  
